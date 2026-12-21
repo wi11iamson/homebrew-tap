@@ -1,0 +1,10 @@
+# Grounding card (wi11iamson Constitution, "The grounding card"). One per repo.
+purpose: "Jordan's fork of the LegionIO Homebrew tap, kept to try formula changes before offering them back to LegionIO."
+owner: jordan
+data_class: public
+dhm: "n/a"  # fork
+evals: "n/a, a fork carrying LegionIO's formulas rather than Jordan's own code"
+price_vs_run_cost: "n/a, open source fork"
+one_way_doors: [send, spend, publish, delete, merge-main, contact-people, access-change, sign, client-data]
+feedback_channel: "upstream issues and CI"
+loop: "upstream's review; keeps Jordan's local LegionIO install current"
